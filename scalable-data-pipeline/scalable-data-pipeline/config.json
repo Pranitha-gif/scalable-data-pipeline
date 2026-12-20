@@ -1,0 +1,9 @@
+{
+  "input_dir": "data/input",
+  "db_path": "data/output/warehouse.db",
+  "chunk_size": 5000,
+  "workers": 4,
+  "max_retries": 3,
+  "retry_backoff_seconds": 0.5,
+  "required_columns": ["id", "name", "amount", "date"]
+}

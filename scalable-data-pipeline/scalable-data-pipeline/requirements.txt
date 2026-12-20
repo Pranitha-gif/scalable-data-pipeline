@@ -1,0 +1,2 @@
+# Standard library only. Optional: pytest for running tests.
+pytest>=7.0
